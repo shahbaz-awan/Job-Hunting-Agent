@@ -200,8 +200,6 @@ No paid APIs or external services required.
 
 ## Author
 
-**[Your Full Name]**  
-Roll Number: [Your Roll Number]  
-Section: [Your Section]  
-GitHub: [Your GitHub Username]  
+**Shahbaz Awan**  
+GitHub: shahbaz-awan  
 Date: April 28, 2026
